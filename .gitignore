@@ -1,0 +1,8 @@
+# Database files
+data/enterprise_data.db
+data/*.db
+data/*.sqlite
+
+# Python cache
+__pycache__/
+*.pyc
